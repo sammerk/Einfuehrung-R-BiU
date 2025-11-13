@@ -1,0 +1,12 @@
+# Willkommen 👋! {.unnumbered}
+
+Hier finden sich
+
+* Erklärungen,
+* interaktive Aufgaben,
+* Daten und
+* Code
+
+für Ihre **Einführung in R** im Rahmen der Statistikvorlesung Wintertsemester 2025-2026.  
+Bitte bearbeiten Sie bis zum 18.11.2025 die Übungen im Großkapitel **Basics** durch.
+
